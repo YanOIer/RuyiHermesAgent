@@ -1,0 +1,47 @@
+[hermes] HERMES_HOME = D:\tmp\RuyiHermesAgent\workspace
+
+┌─────────────────────────────────────────────────────────┐
+│                 🩺 Hermes Doctor                        │
+└─────────────────────────────────────────────────────────┘
+
+◆ Security Advisories
+  ✓ No active security advisories
+
+◆ MCP Server Security
+  ✓ No suspicious MCP stdio commands
+
+◆ Python Environment
+  ✓ Python 3.12.6
+  ✓ Virtual environment active
+  ✓ Version files consistent (0.18.2)
+
+◆ SSL / CA Certificates
+  ✓ SSL CA certificate bundle is valid
+
+◆ Required Packages
+  ✓ OpenAI SDK
+  ✓ Rich (terminal UI)
+  ✓ python-dotenv
+  ✓ PyYAML
+  ✓ HTTPX
+  ✓ Croniter (cron expressions) (optional)
+  ⚠ python-telegram-bot (optional, not installed)
+  ⚠ discord.py (optional, not installed)
+
+◆ Configuration Files
+  ✓ D:\tmp\RuyiHermesAgent\workspace/.env file exists
+Traceback (most recent call last):
+  File "D:\tmp\RuyiHermesAgent\hermes", line 11, in <module>
+    main()
+  File "D:\tmp\RuyiHermesAgent\hermes_cli\main.py", line 14687, in main
+    args.func(args)
+  File "D:\tmp\RuyiHermesAgent\hermes_cli\main.py", line 4308, in cmd_doctor
+    run_doctor(args)
+  File "D:\tmp\RuyiHermesAgent\hermes_cli\doctor.py", line 702, in run_doctor
+    content = env_path.read_text(encoding="utf-8")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Programs\Python\Python312\Lib\pathlib.py", line 1028, in read_text
+    return f.read()
+           ^^^^^^^^
+  File "<frozen codecs>", line 322, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode bytes in position 95-96: invalid continuation byte

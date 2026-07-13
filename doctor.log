@@ -1,0 +1,118 @@
+[hermes] HERMES_HOME = D:\tmp\RuyiHermesAgent\workspace
+
+┌─────────────────────────────────────────────────────────┐
+│                 🩺 Hermes Doctor                        │
+└─────────────────────────────────────────────────────────┘
+
+◆ Security Advisories
+  ✓ No active security advisories
+
+◆ MCP Server Security
+  ✓ No suspicious MCP stdio commands
+
+◆ Python Environment
+  ✓ Python 3.12.6
+  ✓ Virtual environment active
+  ✓ Version files consistent (0.18.2)
+
+◆ SSL / CA Certificates
+  ✓ SSL CA certificate bundle is valid
+
+◆ Required Packages
+  ✓ OpenAI SDK
+  ✓ Rich (terminal UI)
+  ✓ python-dotenv
+  ✓ PyYAML
+  ✓ HTTPX
+  ✓ Croniter (cron expressions) (optional)
+  ⚠ python-telegram-bot (optional, not installed)
+  ⚠ discord.py (optional, not installed)
+
+◆ Configuration Files
+  ✓ D:\tmp\RuyiHermesAgent\workspace/.env file exists
+  ✓ API key or custom endpoint configured
+  ✓ D:\tmp\RuyiHermesAgent\workspace/config.yaml exists
+  ✗ model.provider 'minimax' is set but no API key is configured (check ~/.hermes/.env or run 'hermes setup')
+  ⚠ Config version outdated (v0 → v33) (new settings available)
+
+◆ xAI Model Retirement (May 15, 2026)
+  ✓ No retired xAI models in config
+
+◆ Auth Providers
+  ⚠ Nous Portal auth (not logged in)
+  ⚠ OpenAI Codex auth (not logged in)
+    → No Codex credentials stored. Run `hermes auth` to authenticate.
+  ⚠ MiniMax OAuth (not logged in)
+  ⚠ xAI OAuth (not logged in)
+    → No xAI OAuth credentials stored. Select xAI Grok OAuth (SuperGrok / Premium+) in `hermes model`.
+
+◆ Directory Structure
+  ✓ D:\tmp\RuyiHermesAgent\workspace directory exists
+  ✓ D:\tmp\RuyiHermesAgent\workspace/cron/ exists
+  ✓ D:\tmp\RuyiHermesAgent\workspace/sessions/ exists
+  ✓ D:\tmp\RuyiHermesAgent\workspace/logs/ exists
+  ✓ D:\tmp\RuyiHermesAgent\workspace/skills/ exists
+  ✓ D:\tmp\RuyiHermesAgent\workspace/memories/ exists
+  ✓ D:\tmp\RuyiHermesAgent\workspace/SOUL.md exists (persona configured)
+  ✓ D:\tmp\RuyiHermesAgent\workspace/memories/ directory exists
+    → MEMORY.md not created yet (will be created when the agent first writes a memory)
+    → USER.md not created yet (will be created when the agent first writes a memory)
+    → D:\tmp\RuyiHermesAgent\workspace/state.db not created yet (will be created on first session)
+
+◆ External Tools
+  ✓ git
+  ✓ ripgrep (rg) (faster file search)
+  ✓ docker (optional)
+  ✓ Node.js
+  ⚠ agent-browser not installed (run: npm install)
+
+◆ API Connectivity
+  Running 26 connectivity checks in parallel…                                                                        ⚠ OpenRouter API (not configured)
+
+◆ Tool Availability
+  ✓ clarify
+  ✓ code_execution
+  ✓ cronjob
+  ✓ delegation
+  ✓ file
+  ✓ memory
+  ✓ project
+  ✓ session_search
+  ✓ skills
+  ✓ terminal
+  ✓ todo
+  ✓ tts
+  ✓ kanban (runtime-gated; loaded only for dispatcher-spawned workers)
+  ⚠ browser (system dependency not met)
+  ⚠ browser-cdp (system dependency not met)
+  ⚠ computer_use (system dependency not met)
+  ⚠ discord (missing DISCORD_BOT_TOKEN)
+  ⚠ discord_admin (missing DISCORD_BOT_TOKEN)
+  ⚠ feishu_doc (system dependency not met)
+  ⚠ feishu_drive (system dependency not met)
+  ⚠ hermes-yuanbao (system dependency not met)
+  ⚠ homeassistant (system dependency not met)
+  ⚠ image_gen (system dependency not met)
+  ⚠ spotify (system dependency not met)
+  ⚠ video (system dependency not met)
+  ⚠ video_gen (system dependency not met)
+  ⚠ vision (system dependency not met)
+  ⚠ web (missing EXA_API_KEY, PARALLEL_API_KEY, TAVILY_API_KEY, FIRECRAWL_API_KEY, FIRECRAWL_API_URL, FIRECRAWL_GATEWAY_URL, TOOL_GATEWAY_DOMAIN, TOOL_GATEWAY_SCHEME, TOOL_GATEWAY_USER_TOKEN)
+  ⚠ x_search (missing XAI_API_KEY)
+
+◆ Skills Hub
+  ⚠ Skills Hub directory not initialized (run: hermes skills list)
+  ⚠ No GITHUB_TOKEN (60 req/hr rate limit — set in D:\tmp\RuyiHermesAgent\workspace/.env for better rates)
+
+◆ Memory Provider
+  ✓ Built-in memory active (no external provider configured — this is fine)
+
+────────────────────────────────────────────────────────────
+  Found 3 issue(s) to address:
+
+  1. No credentials found for provider 'minimax'. Run 'hermes setup' or set the provider's API key in D:\tmp\RuyiHermesAgent\workspace/.env, or switch providers with 'hermes config set model.provider <name>'
+  2. Run 'hermes doctor --fix' or 'hermes setup' to migrate config
+  3. Run 'hermes setup' to configure missing API keys for full tool access
+
+  Tip: run 'hermes doctor --fix' to auto-fix what's possible.
+
