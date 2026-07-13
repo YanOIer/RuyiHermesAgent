@@ -1,0 +1,2 @@
+00:42:55 ENTER: queued interrupt msg='quit', agent_running=True
+00:42:55 interrupt fired: msg='quit', children=0, parent._interrupt=True
